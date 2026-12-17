@@ -10,7 +10,7 @@ The prototype is built in Framer, uses Convex for authentication and backend wor
 
 The desktop prototype includes event discovery, individual event and organizer pages, filtering, saved events, authentication, manual and AI-assisted event submission, and administrative review. Add with AI was merged into the main Framer site on November 20, 2026.
 
-The prototype also includes a notifications interface and documented event-change workflows. Verify the complete notification and publishing flows before treating them as production-ready. Phone and tablet layouts are not complete.
+The prototype also includes a notifications interface and documented event-change workflows. Verify the complete notification and publishing flows before treating them as production-ready. 
 
 The primary audience is year-round Cape Cod families with children ages 0–10. Booking, payments, social networking, shared plans, and advanced reminder features are outside the current implementation.
 
@@ -250,7 +250,6 @@ Documented branch testing covered authentication restrictions, invalid file type
 
 **Required regression checks before handoff:**
 
-- Add the two difficult Week 9 listings to the fixture collection and implement or verify a named-fixture override triggered by a test upload.
 - Demonstrate Refusal, No Event, Unreadable, and Error without a live model call. Refusal was not observed in the recorded runs; use a clearly labeled synthetic fixture if needed. Keep simulated responses separate from genuine recorded runs.
 - Test Success and Invalid; neither was observed in the original live fixture set.
 - Test cancellation, a real phone-camera capture, full approval through publication, and the complete event-change notification flow.
@@ -272,12 +271,3 @@ Documented branch testing covered authentication restrictions, invalid file type
 3. Confirm repository install/run commands, deployment instructions, environment variable names, and how to create a local admin test account. These details are not specified in the current handoff materials.
 4. Review the existing form, Flyer Status variants, and fixture collection before changing behavior.
 5. Run the regression checks above, including tests that do not require real AI calls.
-
-## 3.4 Supporting documentation
-
-- Convene — Product Narrative: audience, problem, user journeys, scope, and measures of success.
-- Convene — Functions and Data Architecture: authentication, user interactions, data storage, backend functions, and AI inputs/outputs.
-- Convene — Add with AI: Pattern Library & Interaction Spec: detailed response-state designs, AI behavior patterns, fixture evaluations, and testing evidence.
-- Framer CMS — AI Response Fixtures: exact prompts, recorded model responses, and human evaluations.
-
-Keep detailed design explorations, raw model outputs, and full fixture evaluations in their supporting documentation. Keep this README focused on what a development team must know to understand, build, and test Convene.
