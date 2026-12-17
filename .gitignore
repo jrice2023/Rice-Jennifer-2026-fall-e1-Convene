@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Local secrets and test logins: never commit these
+.env
+.env.local
+.env.*.local
+TEST_ACCOUNTS.md
+
+# Local Convex state
+.convex/
+
+# macOS
+.DS_Store
